@@ -1,8 +1,8 @@
 # One Perfect Dish — Ayam Betutu
 
 [![Bounty](https://make.fun/badge/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3.svg)](https://make.fun/bounty/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3)
-[![Rank](https://make.fun/badge/banggipalok-coder/one-perfect-dish/rank.svg)](https://make.fun/bounty/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3)
-[![Reward](https://make.fun/badge/banggipalok-coder/one-perfect-dish/reward.svg)](https://make.fun/bounty/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3)
+[![Rank](https://make.fun/badge/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3/banggipalok-coder/one-perfect-dish/rank.svg)](https://make.fun/bounty/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3)
+[![Reward](https://make.fun/badge/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3/banggipalok-coder/one-perfect-dish/reward.svg)](https://make.fun/bounty/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3)
 
 One concrete Indonesian recipe: **ayam betutu**, Bali's slow-roasted chicken buried in *base genep* spice paste, sealed in banana leaf, and finished with raw *sambal matah*.
 
